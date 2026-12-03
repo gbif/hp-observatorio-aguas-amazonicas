@@ -4,7 +4,7 @@ lang-ref: sensitive-information
 lang: es
 title: Acceso a datos sensibles
 toc: false
-background: /assets/images/banner-pincipal-1800x441.png
+background: /assets/images/banner-principal-1800x441.png
 height: 41vh
 composition: 
   - type: heroImage
