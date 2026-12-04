@@ -122,7 +122,9 @@ description: |
     window.addEventListener('resize', equalizeHeroSearchTabs);
   </script>
 
-background: /assets/images/home_bg_w1800px.png
+background: /assets/images/new_home_bg_w1800px.png
+imageLicense: | 
+  Diego Pérez / © WCS
 height: 100vh
 permalink: /
 composition:

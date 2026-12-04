@@ -4,7 +4,9 @@ lang-ref: semaprochilodus
 lang: en
 title: <em>Semaprochilodus</em>
 toc: true
-background: /assets/images/pages_bg_wh_w1800px.png
+background: /assets/images/new_banner-general-1800x441.png
+imageLicense: | 
+  Diego Pérez / © WCS
 height: 41vh
 composition: 
   - type: heroImage

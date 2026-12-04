@@ -4,7 +4,9 @@ lang-ref: discover
 lang: pt
 title: Descubra a vida dos rios
 toc: false
-background: /assets/images/fishlist_bg_wh_w1800px.png
+background: /assets/images/new_banner-general-1800x441.png
+imageLicense: | 
+  Diego Pérez / © WCS
 height: 41vh
 composition: 
   - type: heroImage

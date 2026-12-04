@@ -4,7 +4,9 @@ lang-ref: governance
 lang: pt
 title: Ética e governança de dados
 toc: false
-background: /assets/images/banner-pirarucu-1800x441.png
+background: /assets/images/new_banner-general-1800x441.png
+imageLicense: | 
+  Diego Pérez / © WCS
 height: 41vh
 composition: 
   - type: heroImage
